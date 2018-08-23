@@ -15,7 +15,7 @@
 
 ## Ionic
 
-![](https://github.com/rjmfff/CS5551_Student46_ICP/blob/master/ICP1-2018-08-23/ionic.png?raw=true)
+![](https://github.com/rjmfff/CS5551_Student46_ICP/blob/master/ICP1-2018-08-23/ionic2.png?raw=true)
 
 ## Android Studio
 ![](https://github.com/rjmfff/CS5551_Student46_ICP/blob/master/ICP1-2018-08-23/android-studio.png?raw=true)
