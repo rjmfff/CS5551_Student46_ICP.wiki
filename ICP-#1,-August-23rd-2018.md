@@ -1,5 +1,8 @@
 # Platform Details
 
+* Operating System: Linux Mint
+* Desktop Environment: Mate
+
 # Installed Software
 
 ## Node
