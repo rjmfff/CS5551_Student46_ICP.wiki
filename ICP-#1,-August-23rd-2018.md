@@ -33,3 +33,7 @@ Some of this software I already had installed. I have several IDEs I already pre
 ## NPM
 
 ![](https://github.com/rjmfff/CS5551_Student46_ICP/blob/master/ICP1-2018-08-23/npm.png?raw=true)
+
+## WebStorm
+
+Webstorm wants me to upload some form of identification in order to have a free student version. Unless absolutely necessary, I would prefer to use a Free IDE to do my work.
