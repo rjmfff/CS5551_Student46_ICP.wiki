@@ -23,7 +23,7 @@ Here is some starter code for a webpage, including the Bootstrap library:
     <script src="https://maxcdn.bootstrapcdn.com/bootstrap/3.3.7/js/bootstrap.min.js"></script>
    
     <script>
-        <!-- Javascript START →
+        <!-- Javascript START -->
 
         <!-- Javascript END -->
     </script>
