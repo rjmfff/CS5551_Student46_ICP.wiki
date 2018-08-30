@@ -101,7 +101,7 @@ Use these to build a view for the user to interface with.
 
 Example view:
 
-icp2a.png
+![Webpage layout](https://github.com/rjmfff/CS5551_Student46_ICP/blob/master/images/icp2a.png?raw=true)
 
 Next, we need to use JavaScript to add functionality.
 
