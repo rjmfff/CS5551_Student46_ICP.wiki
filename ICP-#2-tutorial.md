@@ -279,3 +279,130 @@ If you open this in Firefox, you will see all the data it gives back.
 ```
 
 We are going to use this URL to pull data in our JavaScript.
+
+### Using the wunderground API in JS
+
+JQuery gives us a function to be able to pull information from these external API URLs. It looks like this:
+
+```js
+var apiString =
+    "http://api.wunderground.com/api/4bbbc25f4f5946dd/hourly/q/"
+    + state
+    + "/" + city
+    + ".json";
+
+$.getJSON( apiString, function( data ) {
+    // the data variable stores the information about the weather\
+} );
+```
+
+We will be able to access the weather information via the data variable. Notice the text that was given in Firefox:
+
+Example ways to access the data:
+
+Get the hour for the first time (Time 0):
+```js
+data["hourly_forecast"][0]["FCTTIME"]["hour"]
+```
+
+Get the temperature:
+```js
+data["hourly_forecast"][0]["temp"]["english"]
+```
+
+Get the condition:
+```js
+data["hourly_forecast"][0]["condition"]
+```
+
+You can store these in variables:
+
+```js
+var hour = data["hourly_forecast"][0]["FCTTIME"]["hour"];
+var tempF = data["hourly_forecast"][0]["temp"]["english"];
+var tempCondition = data["hourly_forecast"][0]["condition"];
+```
+
+Notice that we’re accessing item 0. Data has an array of weather information for different hours. You can use 0, 1, 2, 3, 4, etc... 
+
+### Displaying information to user on webpage
+
+Finally, you can show these variable values on the webpage via JQuery.
+
+#### JavaScript: 
+
+```js
+$( "#weather-list" ).append( "<li>"
+    + "HOUR: " + hour + ", "
+    + "TEMP: " + tempF + ", "
+    + "CONDITION: " + tempCondition
+    + "</li>" );
+```
+
+#### HTML:
+
+```html
+<ul id="weather-list">
+</ul>
+```
+
+## JavaScript: All together
+
+A lot of the JS code goes in very specific places. The total thing will look like this:
+
+```html
+<script>
+     $( document ).ready( function() {   // when document finishes loading...     
+
+        function GetWeather( city, state ) { // weather function
+            var apiString =
+                "http://api.wunderground.com/api/4bbbc25f4f5946dd/hourly/q/"
+                + state
+                + "/" + city
+                + ".json";
+
+            $.getJSON( apiString, function( data ) {
+                // the data variable stores the information about the weather
+                var hour = data["hourly_forecast"][0]["FCTTIME"]["hour"];
+                var tempF = data["hourly_forecast"][0]["temp"]["english"];
+                var tempCondition = data["hourly_forecast"][0]["condition"];
+
+                // show information on webpage
+                $( "#weather-list" ).append( "<li>"
+                    + "HOUR: " + hour + ", "
+                    + "TEMP: " + tempF + ", "
+                    + "CONDITION: " + tempCondition
+                    + "</li>" );
+            } ); // end of $.getJSON( apiString, function( data ) {
+        } // end of function GetWeather( city, state ) {
+
+        $( "#search" ).click( function() {
+            // Get textbox city and state
+            var city = $( "#city-textbox" ).val();
+            var state = $( "#state-textbox" ).val();
+            
+            // Pass that data into the GetWeather function
+            GetWeather( city, state );
+        } ); // end of $( "#search" ).click( function() {
+        
+     } ); // end of $( document ).ready( function() {
+</script>
+```
+## HTML: All together
+
+Your webpage will end uplooking like this:
+
+```html
+<!-- Webpage START -->
+
+<p>Weather:</p>
+<ul id="weather-list">
+</ul>
+
+<p>City: <input type="text" id="city-textbox"></p>
+<p>State: <input type="text" id="state-textbox"></p>
+
+<input type="button" id="search" value="Search" class="btn">
+
+<!-- Webpage END -->
+```
