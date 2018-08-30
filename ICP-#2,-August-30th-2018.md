@@ -12,7 +12,7 @@ To allow the user to enter a **city** and a **state** and load their weather det
 A simple form is presented to the user, with city and state side-by-side on a PC interface, and on their own rows on a mobile interface:
 
 ```html
-<div class="container bg-1">
+<div class="container">
     <h3 class="margin">Weather Puller</h3>
     
     <p>Rachel Singh</p>
@@ -36,6 +36,41 @@ A simple form is presented to the user, with city and state side-by-side on a PC
         </div> <!-- row -->
     </form>
 </div>
+```
+
+And there is a placeholder table waiting for the data:
+
+```html
+<div class="container" id="current-weather">
+    <div class="row">
+        <h2>Current Weather</h2>
+        <p id="which-city"></p>
+        <br>
+
+        <table class="table" id="weather-table">
+            <tr>
+                <th>Time</th>
+                <th>Condition</th>
+                <th>Temperature</th>
+                <th>Feels like</th>
+            </tr>
+        </table>
+    </div>
+</div>
+```
+
+In the JavaScript file, JQuery will detect a button click:
+
+```js
+$( "#weatherButton" ).click( function() {
+    FindWeather( $("#city").val(), $("#state").val() );
+} );
+```
+
+The FindWeather function will clear out the table, if a search has been done before:
+
+```js
+$( ".weather-entry" ).remove();
 ```
 
 ## Input
