@@ -1,3 +1,5 @@
+![](https://github.com/rjmfff/CS5551_Student46_ICP/blob/master/images/icp2b.png?raw=true)
+
 ## Team
 
 * [Rachel Singh](https://github.com/rjmfff)
