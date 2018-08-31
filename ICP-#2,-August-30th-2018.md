@@ -73,8 +73,36 @@ The FindWeather function will clear out the table, if a search has been done bef
 $( ".weather-entry" ).remove();
 ```
 
+The API string is built, based on the URL given:
+
+```js
+var apiString = apiStringBase + state + "/" + city + ".json";
+```
+
+And then JQuery's getJSON call is used to retrieve the data. From there, the information is appended to the table in the HTML.
+
+```js
+$.getJSON( apiString, function( data ) {
+    console.log( data );
+    console.log( data["hourly_forecast"] );
+
+    for ( var h = 0; h < 5; h++ )
+    {
+        tableStr = "<tr class='weather-entry'>"
+            + "<td>" + data["hourly_forecast"][h]["FCTTIME"]["hour"] + ":" + data["hourly_forecast"][h]["FCTTIME"]["min"] + "</td>" // time
+            + "<td>" + data["hourly_forecast"][h]["condition"] + "</td>" // condition
+            + "<td>" + data["hourly_forecast"][h]["temp"]["english"] + " &#176;F / " + data["hourly_forecast"][h]["temp"]["metric"] + " &#176;C</td>" // temperature
+            + "<td>" + data["hourly_forecast"][h]["feelslike"]["english"] + " &#176;F / " + data["hourly_forecast"][h]["temp"]["metric"] + " &#176;C</td>" // feels like
+            + "</tr>";
+        $( "#weather-table" ).append( tableStr );
+    }
+} );
+```
+
 ## Input
 
-## Note to self
+The user inputs a city and state, and clicks the "Retrieve Weather" button. The page also loads the weather for Olathe, KS by default.
 
-Source code snippets
+## Tutorial
+
+To help my teammate, who has had little experience with HTML and no experience with CSS or JavaScript, I also wrote this tutorial for her: https://github.com/rjmfff/CS5551_Student46_ICP/wiki/ICP-%232-tutorial
