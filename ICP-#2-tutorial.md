@@ -114,11 +114,11 @@ The Bootstrap library and JQuery libraries are included in the starter file. Jav
 JavaScript code should go within this area in the file:
 
 ```html
+<!-- Javascript START -->
 <script>
-    <!-- Javascript START →
 
-    <!-- Javascript END -->
 </script>
+<!-- Javascript END -->
 ```
 
 We can define functions in here, and use JQuery to detect events - such as a button click.
