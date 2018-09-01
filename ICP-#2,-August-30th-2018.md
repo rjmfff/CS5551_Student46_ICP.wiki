@@ -1,5 +1,7 @@
 ![](https://github.com/rjmfff/CS5551_Student46_ICP/blob/master/images/icp2b.png?raw=true)
 
+Note: The specification **did not mention AngularJS**, so for this version I did it with just JQuery and Bootstrap, *as mentioned in the spec.*
+
 ## Team
 
 * [Rachel Singh](https://github.com/rjmfff)
