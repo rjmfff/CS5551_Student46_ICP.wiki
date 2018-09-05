@@ -110,3 +110,6 @@ JavaScript code:
 
 ## Video
 
+<a href="http://www.youtube.com/watch?feature=player_embedded&v=ms-sduH1yN4
+" target="_blank"><img src="http://img.youtube.com/vi/ms-sduH1yN4/0.jpg" 
+alt="ICP3 Video" width="240" height="180" border="10" /></a>
