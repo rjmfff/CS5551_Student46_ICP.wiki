@@ -41,25 +41,27 @@ The features of this webpage will be:
 
 ### Starter code
 
-We can use the starter code from last time as well:
-
 ```html
 <!DOCTYPE html>
 <html lang="en">
 <head>
-    <title> ICP2 </title>
+    <title> ICP3 </title>
     <meta charset="utf-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
     <link rel="stylesheet" href="https://maxcdn.bootstrapcdn.com/bootstrap/3.3.7/css/bootstrap.min.css">
     <link href="https://fonts.googleapis.com/css?family=Montserrat" rel="stylesheet">
     <script src="https://ajax.googleapis.com/ajax/libs/jquery/3.2.1/jquery.min.js"></script>
     <script src="https://maxcdn.bootstrapcdn.com/bootstrap/3.3.7/js/bootstrap.min.js"></script>
-   
-    <!-- Javascript START -->
-    <script>
 
-    </script>
-    <!-- Javascript END -->
+    <!-- CSS START -->
+    <style>
+        body {
+            background: white;  /* Set background color */
+            color: black;       /* Set text color */
+            font-family: sans-serif; /* Set font */
+        }
+    </style>
+    <!-- CSS END -->
 
 </head>
 <body>
@@ -68,6 +70,7 @@ We can use the starter code from last time as well:
     <div class="row">
         <div class="col-md-12">
             <!-- Webpage START -->
+            <h1>Webpage name</h1>
 
 
             <!-- Webpage END -->
@@ -76,12 +79,63 @@ We can use the starter code from last time as well:
 </div>
 
 
+<!-- Javascript START -->
+<script>
+
+</script>
+<!-- Javascript END -->
+
 </body>
 </html>
 ```
 
-### Read the recipe name
+### Front-end Design
 
-#### Front-end
+First, we should set up the basic webpage. The user will need a textbox to enter a recipe name in, and a button to click once they're ready to search. Remember that these will be **input** tags.
 
-When the user clicks the "Search Recipe" button on the webpage, a box will pop up. They will enter 
+**Textbox:**
+
+```html
+<input type="text" class="form-control" value="" placeholder="Recipe name">
+```
+
+**Button:**
+
+```html
+<input type="button" class="btn btn-success" value="Search!">
+```
+
+You will also need a place where you will display the **calories** and **serving weight** as well. These can also be textboxes, or just paragraph tags, or anything else.
+
+#### Angular tags in the HTML
+
+##### Recipe textbox
+
+We will need Angular to interface with the HTML, so our fields need some Angular tags.
+For your textbox, add a ```ng-model``` attribute, and give it a "variable name" to identify it by. E.g., ```ng-model="recipeName"```.
+
+##### Get Recipe button
+
+For the button, we need it to call a function once clicked. Add a ```ng-click``` attribute, and give it a function name. E.g., ```ng-click="getRecipe()"```
+
+##### Calories and weight labels
+
+For these labels, use the ```ng-bind``` attribute to bind it to a new variable name (you will generate this in the JavaScript later after the API call). Example names could just be ```calories``` and ```weight```. E.g., ```<p ng-bind="calories"></p>```
+
+
+### AngularJS
+
+#### Initialization
+
+Angular apps will begin with the following code, within script tags. 
+
+```js
+    var app = angular.module( "RecipeApp", [] );
+    app.controller( "recipeController", function( $scope ) {
+        $scope.initialize = function() {
+            // Initialize data here
+    }
+} );
+```
+
+We will need to create variables for ```calories``` and ```weight```, which will be *bound* to the labels in the HTML. Additionally, we will need to make a ```getRecipe()``` function to be called once the Get Recipe button is clicked.
