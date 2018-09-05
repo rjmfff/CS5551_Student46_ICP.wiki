@@ -32,3 +32,6 @@ Many web services have APIs for other programmers to create external tools to in
 
 -----
 
+## Webpage creation
+
+From the class tutorial, copy the **home.html** file into your project folder. We will be working here. Also copy the **css**, **fonts**, **images**, and **js** folders into your project. The core page base is already set up.
