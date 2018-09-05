@@ -67,6 +67,8 @@ The features of this webpage will be:
 </head>
 <body>
 
+<div ng-app="RecipeApp" ng-init="initialize()" ng-controller="recipeController"> <!-- start angular app -->
+
 <div class="container">
     <div class="row">
         <div class="col-md-12">
@@ -78,6 +80,8 @@ The features of this webpage will be:
         </div>
     </div>
 </div>
+
+</div> <!-- end angular app -->
 
 
 <!-- Javascript START -->
