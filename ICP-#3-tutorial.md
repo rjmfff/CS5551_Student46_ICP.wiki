@@ -160,7 +160,8 @@ $scope.initialize = function() {
 And, you'll want to declare a function after the initialize function:
 
 ```js
-$scope.getRecipe = function( recipeName ) {
+$scope.getRecipe = function() {
+    console.log();
 }
 ```
 
