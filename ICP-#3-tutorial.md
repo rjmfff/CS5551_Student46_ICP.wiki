@@ -147,17 +147,17 @@ We will need to create variables for ```calories``` and ```weight```, which will
 Within the ```initialize``` function, you can set ```calories``` and ```weight``` to default values.
 
 ```js
-        $scope.initialize = function() {
-            $scope.calories = 0;
-            $scope.weight = 0;
-        }
+$scope.initialize = function() {
+    $scope.calories = 0;
+    $scope.weight = 0;
+}
 ```
 
 And, you'll want to declare a function after the initialize function:
 
 ```js
-        $scope.getRecipe = function( recipeName ) {
-        }
+$scope.getRecipe = function( recipeName ) {
+}
 ```
 
 Here, the input parameter is ```recipeName```. This name should match your **input text box's** ng-model name. You will use the recipe name to build the API search URL.
