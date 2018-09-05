@@ -206,9 +206,27 @@ And, you'll want to declare a function after the initialize function:
 
 ```js
 $scope.getRecipe = function() {
-    console.log();
 }
 ```
 
-Here, the input parameter is ```recipeName```. This name should match your **input text box's** ng-model name. You will use the recipe name to build the API search URL.
+#### Text-to-Speech - Watson
 
+Within your getRecipe function, build your Watson URL like this:
+
+```js
+var url = watson_url + "/v1/synthesize?"
+    + "username=" + watson_username
+    + "&password=" + watson_password
+    + "&text=" + text;
+```
+
+Next, we'll have to create a sound file in JavaScript and play the file given to us by this URL. To create a sound file, it will look like this:
+
+```js
+var mySound = new Audio( "SoundPath.mp3" );
+mySound.play();
+```
+
+Here, instead of "SoundPath.mp3", you'll put in your API url. It will load the audio file from there and then play it for you.
+
+#### Calories and Weight - Nutritionix
