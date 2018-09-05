@@ -32,6 +32,12 @@ Many web services have APIs for other programmers to create external tools to in
 
 -----
 
+## Webpage files
+
+In your project folder, you will at least need a **html** file
+
+-----
+
 ## Webpage creation
 
 The features of this webpage will be:
