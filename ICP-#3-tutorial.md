@@ -214,7 +214,7 @@ $scope.getRecipe = function() {
 Within your getRecipe function, build your Watson URL like this:
 
 ```js
-var url = watson_url + "/v1/synthesize?"
+var wURL = watson_url + "/v1/synthesize?"
     + "username=" + watson_username
     + "&password=" + watson_password
     + "&text=" + text;
@@ -230,3 +230,49 @@ mySound.play();
 Here, instead of "SoundPath.mp3", you'll put in your API url. It will load the audio file from there and then play it for you.
 
 #### Calories and Weight - Nutritionix
+
+For Nutritionix, you will build the API URL like this:
+
+```js
+var nURL = "https://api.nutritionix.com/v1_1/"
+    + "search/" + text + "?results=0:1&fields=*"
+    + "&appId=" + nutritionix_appid
+    + "&appKey=" + nutritionix_appkey;
+```
+
+This will give us information on the searched term, like...
+
+* total_hits	46110
+* max_score	12.113371
+* hits	
+  * 0	
+    * _index	"f762ef22-e660-434f-9071-a10ea6691c27"
+    * _type	"item"
+    * _id	"5976643fa690431a53463b05"
+    * _score	12.113371
+    * fields	
+      * old_api_id	null
+      * item_id	"5976643fa690431a53463b05"
+      * item_name	"Cheese, cheddar - 1 piece"
+      * brand_id	"513fcc648110a4cafb90ca5e"
+      * brand_name	"USDA"
+      * item_description	null
+      * updated_at	"2017-07-24T21:18:55.000Z"
+
+and so on. In particular, we want the fields ```nf_calories``` and ```nf_serving_weight_grams```.
+
+Next, we can use AngularJS to call this url via AJAX. The documentation for this function is here: https://docs.angularjs.org/api/ng/service/$http
+
+```js
+$http( { method: "GET", url: nURL } ).then( function successCallback( response ) {
+    console.log( response );
+} );
+```
+
+Then, you can assign the response values to your scope variables...
+
+```js
+$scope.food = response["data"]["hits"][0]["fields"]["item_name"];
+```
+
+(But set your Calories and Weight)
