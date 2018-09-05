@@ -34,7 +34,46 @@ Many web services have APIs for other programmers to create external tools to in
 
 ## Webpage files
 
-In your project folder, you will at least need a **html** file
+In your project folder, you will at least need a **html** file for the base webpage. Your Angular script can go in here as well, or you can create a separate javascript file for it.
+
+However, what you *should* do is also have a javascript file to store your API keys in - and then tell Git to ignore these files.
+
+So, create a **.js** file like "api.js", and inside this file, create variables for your API information:
+
+```js
+nutritionix_appid = "API";
+nutritionix_appkey = "API";
+
+watson_url = "https://stream.watsonplatform.net/text-to-speech/api"
+watson_username = "API"
+watson_password = "API"
+```
+
+Next, you will update the git ignore file to ignore this, so you don't commit sensitive information to your repository.
+
+Open up Git Bash in your project folder, and type:
+
+```
+notepad .gitignore
+```
+
+(If you're in Windows)
+
+A text file will open up. Add the following to the file, then save and quit:
+
+```
+api.js
+```
+
+Now, it won't be committed to your repository. This is a good practice for API keys, or any where you may have a password saved to use in code.
+
+Include this api file in your main html file like this:
+
+```html
+<script src="api.js"></script>
+```
+
+Then you can use those variables in your program.
 
 -----
 
