@@ -51,7 +51,8 @@ The features of this webpage will be:
     <link rel="stylesheet" href="https://maxcdn.bootstrapcdn.com/bootstrap/3.3.7/css/bootstrap.min.css">
     <link href="https://fonts.googleapis.com/css?family=Montserrat" rel="stylesheet">
     <script src="https://ajax.googleapis.com/ajax/libs/jquery/3.2.1/jquery.min.js"></script>
-    <script src="https://maxcdn.bootstrapcdn.com/bootstrap/3.3.7/js/bootstrap.min.js"></script>
+    <script src="https://maxcdn.bootstrapcdn.com/bootstrap/3.3.7/js/bootstrap.min.js">
+    <script src="https://ajax.googleapis.com/ajax/libs/angularjs/1.6.9/angular.min.js"></script></script>
 
     <!-- CSS START -->
     <style>
@@ -89,6 +90,8 @@ The features of this webpage will be:
 </html>
 ```
 
+-----
+
 ### Front-end Design
 
 First, we should set up the basic webpage. The user will need a textbox to enter a recipe name in, and a button to click once they're ready to search. Remember that these will be **input** tags.
@@ -122,6 +125,7 @@ For the button, we need it to call a function once clicked. Add a ```ng-click```
 
 For these labels, use the ```ng-bind``` attribute to bind it to a new variable name (you will generate this in the JavaScript later after the API call). Example names could just be ```calories``` and ```weight```. E.g., ```<p ng-bind="calories"></p>```
 
+-----
 
 ### AngularJS
 
@@ -139,3 +143,22 @@ Angular apps will begin with the following code, within script tags.
 ```
 
 We will need to create variables for ```calories``` and ```weight```, which will be *bound* to the labels in the HTML. Additionally, we will need to make a ```getRecipe()``` function to be called once the Get Recipe button is clicked.
+
+Within the ```initialize``` function, you can set ```calories``` and ```weight``` to default values.
+
+```js
+        $scope.initialize = function() {
+            $scope.calories = 0;
+            $scope.weight = 0;
+        }
+```
+
+And, you'll want to declare a function after the initialize function:
+
+```js
+        $scope.getRecipe = function( recipeName ) {
+        }
+```
+
+Here, the input parameter is ```recipeName```. This name should match your **input text box's** ng-model name. You will use the recipe name to build the API search URL.
+
