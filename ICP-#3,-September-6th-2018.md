@@ -4,6 +4,10 @@
 
 In this project, the user enters a recipe they want to find. Upon searching, the recipe is found and the calories and serving weight is provided in text to the user, and the found recipe name is read aloud with the Watson text-to-speech API.
 
+**Please view the latest source code on GitHub for the latest code/comments.**
+
+https://github.com/rjmfff/CS5551_Student46_ICP/blob/master/ICP3-2018-09-06/icp3.html
+
 ### HTML - Output fields
 
 These fields are used to output the data after a search:
