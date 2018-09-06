@@ -184,7 +184,7 @@ Angular apps will begin with the following code, within script tags.
 
 ```js
     var app = angular.module( "RecipeApp", [] );
-    app.controller( "recipeController", function( $scope ) {
+    app.controller( "recipeController", function( $scope, $http ) {
         $scope.initialize = function() {
             // Initialize data here
     }
