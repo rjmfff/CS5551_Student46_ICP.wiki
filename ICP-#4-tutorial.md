@@ -22,4 +22,8 @@ This button calls the ```checkCredentials``` function within the **LoginActivity
 
 ## Task 2: Add language options
 
+### User Interface
+
+Open up the **content_translate.xml** layout file. You can add UI elements to allow the user to select a "from" and "to" language option. Left of the UI preview window is the element list, sorted by feature (Common, Text, Buttons, ...)
+
 ## Task 3: Logout feature
