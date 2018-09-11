@@ -34,4 +34,10 @@ However, by default this layout item wants to take up more vertical space than I
 
 ![Properties pane](https://github.com/rjmfff/CS5551_Student46_ICP/blob/master/images/icp4b.png?raw=true)
 
+In Android Studio, a dropdown box is called a **Spinner**. It is located under the **Containers** part of the element toolbox. I've added two (one for "from language", one for "to language") I've also updated their IDs to reflect their use. We can add the list of languages *programmatically*, in the Java code.
+
+![Spinners](https://github.com/rjmfff/CS5551_Student46_ICP/blob/master/images/icp4c.png?raw=true)
+
+### Java Code
+
 ## Task 3: Logout feature
