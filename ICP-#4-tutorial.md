@@ -26,4 +26,8 @@ This button calls the ```checkCredentials``` function within the **LoginActivity
 
 Open up the **content_translate.xml** layout file. You can add UI elements to allow the user to select a "from" and "to" language option. Left of the UI preview window is the element list, sorted by feature (Common, Text, Buttons, ...)
 
+I'm going to put a layout object so that I can make two drop-down boxes side-by-side. By adding the **LinearLayout (horizontal)** above my **btn_Search** item, I can create items side-by-side without worrying about positioning.
+
+However, by default this layout item wants to take up more vertical space than I want. Under its properties, I'm changing the **layout_height** from **match_parent** to **wrap_content**. Then, it will expand as I add items to it.
+
 ## Task 3: Logout feature
