@@ -46,4 +46,6 @@ In Android Studio, a dropdown box is called a **Spinner**. It is located under t
 
 Back in the **content_translate.xml** layout, add a **Button** to the page. Change its **text** property to "Log Out" and update its ID to something relating to its function. Adjust its styling as you'd like.
 
+You can move the button to the center of the form by changing its **layout_gravity** to **center_horizontal**. You can inspect the Convert button to copy its style properties.
+
 ### Java Code
