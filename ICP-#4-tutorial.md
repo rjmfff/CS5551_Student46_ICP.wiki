@@ -28,6 +28,10 @@ Open up the **content_translate.xml** layout file. You can add UI elements to al
 
 I'm going to put a layout object so that I can make two drop-down boxes side-by-side. By adding the **LinearLayout (horizontal)** above my **btn_Search** item, I can create items side-by-side without worrying about positioning.
 
+![Screenshot of the element list](https://github.com/rjmfff/CS5551_Student46_ICP/blob/master/images/icp4a.png?raw=true)
+
 However, by default this layout item wants to take up more vertical space than I want. Under its properties, I'm changing the **layout_height** from **match_parent** to **wrap_content**. Then, it will expand as I add items to it.
+
+![Properties pane](https://github.com/rjmfff/CS5551_Student46_ICP/blob/master/images/icp4b.png?raw=true)
 
 ## Task 3: Logout feature
