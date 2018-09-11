@@ -40,6 +40,10 @@ In Android Studio, a dropdown box is called a **Spinner**. It is located under t
 
 ### Java Code
 
+You can tell from the **TranslateActivity** code that the **Yandex** API is being used for translations. Any API will usually have lots of documentation with it. You can view the Yandex translation API documentation here: https://tech.yandex.com/translate/doc/dg/concepts/About-docpage/
+
+For this feature, we want to get a list of supported features. That documentation is here: https://tech.yandex.com/translate/doc/dg/reference/getLangs-docpage/
+
 ## Task 3: Logout feature
 
 ### User Interface
