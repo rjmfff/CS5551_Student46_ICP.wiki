@@ -170,7 +170,72 @@ protected void onCreate(Bundle savedInstanceState) {
 
 #### Getting the language list
 
+First, we will need to build a ```String``` to store the API call, which is a URL. There is already a URL being built for the translate function:
 
+```java
+String getURL = "https://translate.yandex.net/api/v1.5/tr.json/translate?key="
+                + YANDEX_API_KEY +
+                "&text=" + sourceText +"&" +
+                "lang=en-es&[format=plain]&[options=1]&[callback=set]";//The API service URL
+```
+
+(Note: I replaced the key hard-coded in the URL with a variable. ```String YANDEX_API_KEY = "trnsl.1.1.20151023T145251Z.bf1ca7097253ff7e.c0b0a88bea31ba51f72504cc0cc42cf891ed90d2";```)
+
+Ours will be similar, but using the ```getLangs``` command.
+
+```java
+String getURL = "https://translate.yandex.net/api/v1.5/tr.json/getLangs?key="
+        + YANDEX_API_KEY +
+        "&ui=en";//The API service URL
+```
+
+And then we go through the ugly bunch of code. Here's the skeleton that you can use:
+
+```java
+OkHttpClient client = new OkHttpClient();
+        try { // attempt to do the following. Catch the error (below) if there's an exception (error).
+
+            // Send a request to the API URL
+            Request request = new Request.Builder()
+                    .url(getURL)
+                    .build();
+
+            // Create a callback for the request. When the request returns, run onResponse if it's a success.
+            client.newCall(request).enqueue(new Callback() {
+
+                // This handles a failed API request
+                @Override
+                public void onFailure(Call call, IOException e) {
+                    System.out.println(e.getMessage());
+                }
+
+                // This handles a successful API request
+                @Override
+                public void onResponse(Call call, Response response) throws IOException {
+                    // Try the following...
+                    // ** CREATE VARIABLES FOR BELOW HERE **
+
+                    try {
+                    // ** ADD RETRIEVAL CODE HERE **                       
+
+                        // Execute this once the UI thread is ready to update.
+                        runOnUiThread(new Runnable() {
+                            @Override
+                            public void run() {
+                                // ** ADD UI UPDATE CODE HERE **
+                            }
+                        }); // callback
+
+                    } catch (JSONException e) {
+                        e.printStackTrace();
+                    }
+                }
+            }); // callback
+        } // external try
+        catch (Exception ex) {
+            outputTextView.setText(ex.getMessage());
+        }
+```
 
 ## Task 3: Logout feature
 
