@@ -19,6 +19,7 @@ You will use the code provided to us in the tutorial, and modify the existing pr
 First, we need to find what gets called when the **Sign In** button gets clicked. Open the **content_login.xml** file, and click on the Sign In button. Its properties will be displayed on the right-hand side. In these properties, **onClick** shows us what function is called when this button is clicked.
 
 This button calls the ```checkCredentials``` function within the **LoginActivity.java** file. You can update the Username and Password here.
+
 -----
 
 ## Task 2: Logout feature
