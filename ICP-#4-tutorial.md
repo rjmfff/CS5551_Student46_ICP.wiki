@@ -168,7 +168,7 @@ protected void onCreate(Bundle savedInstanceState) {
 }
 ```
 
-#### Getting the language list
+#### Calling the API
 
 First, we will need to build a ```String``` to store the API call, which is a URL. There is already a URL being built for the translate function:
 
@@ -236,7 +236,76 @@ catch (Exception ex) {
     outputTextView.setText(ex.getMessage());
 }
 ```
+Here's what needs to happen:
 
+1. The ```onResponse``` function gives us the result of the API call in the ```response``` variable.
+2. We need to create a ```JSONObject``` to store the result (converted from a String to a JSONObject)
+3. We need to access the "langs" object that is *within* the result (an Object in an Object).
+4. We need to store all the languages in an Array List
+5. Once the UI is ready to update, we need to update the Spinners to use the language Array List.
+
+#### Variables for the response
+
+My variables (under the ```// ** CREATE VARIABLES FOR BELOW HERE **``` part) are:
+
+```java
+final String result = response.body().string();
+final JSONObject jsonResult;
+final JSONObject langMap;
+final Iterator<String> keys;
+```
+
+* The ```result``` string stores the plaintext JSON result from the API call.
+* The ```jsonResult``` will store *all* the results. 
+* The ```langMap``` will only store the *langs* portion of the object. 
+* The ```keys``` Iterator will store all the keys from the ```langMap```.
+
+#### Retrieving and cleaning up the data
+
+Within the section labeled ```// ** ADD RETRIEVAL CODE HERE **```:
+
+* Convert ```result``` to a JSONObject and store it: ```jsonResult = new JSONObject(result);```
+* Pull the "langs" object from the ```jsonResult```: ```langMap = jsonResult.optJSONObject("langs");```
+* Pull the keys from the ```langMap``` object: ```keys = langMap.keys();```
+
+Next, to convert the Iterator data (```keys```) into an ArrayList, I did the following:
+
+```java
+// Create a list of strings to store all the language names.
+List<String> languageList = new ArrayList<>();
+while ( keys.hasNext() )
+{
+    languageList.add(langMap.getString(keys.next()));
+}
+```
+
+* Loop while there are more keys to look at...
+  * Get the next langMap item with this key, and store it in languageList.
+
+It might help to learn about Maps / Dictionaries / Associative Arrays if you're unfamiliar with key-value pairs.
+
+#### Creating an adapter for the data
+
+Next, we have to create an adapter to link the ArrayList to the Spinners. The adapter can be made like this:
+
+```java
+final ArrayAdapter<String> languageAdapter = new ArrayAdapter<String>(TranslateActivity.this, android.R.layout.simple_spinner_item, languageList);
+```
+
+#### Updating the UI
+
+Under the ```run()``` function, labeled with ```// ** ADD UI UPDATE CODE HERE **```:
+
+Now we just have to bind the Spinners to the adapter. The, er, *easy* part.
+
+```java
+fromSpinner.setAdapter(languageAdapter);
+toSpinner.setAdapter(languageAdapter);
+```
+
+OK... So that was pulling the list of languages and adding it to the UI... now we also have to update the Convert functionality to work with these new languages.
+
+#### Updating the translateText function
 
 
 ## Task 3: Logout feature
