@@ -20,6 +20,8 @@ First, we need to find what gets called when the **Sign In** button gets clicked
 
 This button calls the ```checkCredentials``` function within the **LoginActivity.java** file. You can update the Username and Password here.
 
+-----
+
 ## Task 2: Add language options
 
 ### User Interface
@@ -307,6 +309,54 @@ OK... So that was pulling the list of languages and adding it to the UI... now w
 
 #### Updating the translateText function
 
+This is going to require updating the API URL in the ```translateText``` function, but we also need a way to convert "English" to "en", and the rest of the language codes.
+
+As a class member, I'm adding a new variable: ```Map<String, String> langToCode;```
+
+In the ```onCreate``` function, I'm initializing it: ```langToCode = new HashMap<String, String>();```
+
+In ```populateSupportedLanguages()```, I'm adding values to it while pulling the language data for our Spinners:
+
+```java
+while ( keys.hasNext() )
+{
+    String key = keys.next();
+    String value = langMap.getString(key);
+    languageList.add(value);
+    langToCode.put(value, key);
+}
+```
+
+Now, back to the ```translateText``` function. Notice in the URL, "en-es" is hard-coded:
+
+```java
+String getURL = "https://translate.yandex.net/api/v1.5/tr.json/translate?key="
+        + YANDEX_API_KEY +
+        "&text=" + sourceText +"&" +
+        "lang=en-es&[format=plain]&[options=1]&[callback=set]";//The API service URL
+```
+
+All you have to do is update "en" with the ```fromSpanner``` value, mapped back to a language code.
+
+```java
+String fromLanguage = fromSpinner.getSelectedItem().toString();
+String fromCode = langToCode.get(fromLanguage);
+```
+
+(same for "to language")
+
+And update the URL:
+
+```java
+String getURL = "https://translate.yandex.net/api/v1.5/tr.json/translate?key="
+        + YANDEX_API_KEY +
+        "&text=" + sourceText +"&" +
+        "lang=" + fromCode + "-" + toCode + "&[format=plain]&[options=1]&[callback=set]";//The API service URL
+```
+
+Phew. Okay. Take a break.
+
+-----
 
 ## Task 3: Logout feature
 
