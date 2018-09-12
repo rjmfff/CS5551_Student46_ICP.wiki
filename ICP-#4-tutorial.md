@@ -193,49 +193,51 @@ And then we go through the ugly bunch of code. Here's the skeleton that you can 
 
 ```java
 OkHttpClient client = new OkHttpClient();
-        try { // attempt to do the following. Catch the error (below) if there's an exception (error).
+try { // attempt to do the following. Catch the error (below) if there's an exception (error).
 
-            // Send a request to the API URL
-            Request request = new Request.Builder()
-                    .url(getURL)
-                    .build();
+    // Send a request to the API URL
+    Request request = new Request.Builder()
+            .url(getURL)
+            .build();
 
-            // Create a callback for the request. When the request returns, run onResponse if it's a success.
-            client.newCall(request).enqueue(new Callback() {
+    // Create a callback for the request. When the request returns, run onResponse if it's a success.
+    client.newCall(request).enqueue(new Callback() {
 
-                // This handles a failed API request
-                @Override
-                public void onFailure(Call call, IOException e) {
-                    System.out.println(e.getMessage());
-                }
-
-                // This handles a successful API request
-                @Override
-                public void onResponse(Call call, Response response) throws IOException {
-                    // Try the following...
-                    // ** CREATE VARIABLES FOR BELOW HERE **
-
-                    try {
-                    // ** ADD RETRIEVAL CODE HERE **                       
-
-                        // Execute this once the UI thread is ready to update.
-                        runOnUiThread(new Runnable() {
-                            @Override
-                            public void run() {
-                                // ** ADD UI UPDATE CODE HERE **
-                            }
-                        }); // callback
-
-                    } catch (JSONException e) {
-                        e.printStackTrace();
-                    }
-                }
-            }); // callback
-        } // external try
-        catch (Exception ex) {
-            outputTextView.setText(ex.getMessage());
+        // This handles a failed API request
+        @Override
+        public void onFailure(Call call, IOException e) {
+            System.out.println(e.getMessage());
         }
+
+        // This handles a successful API request
+        @Override
+        public void onResponse(Call call, Response response) throws IOException {
+            // Try the following...
+            // ** CREATE VARIABLES FOR BELOW HERE **
+
+            try {
+            // ** ADD RETRIEVAL CODE HERE **                       
+
+                // Execute this once the UI thread is ready to update.
+                runOnUiThread(new Runnable() {
+                    @Override
+                    public void run() {
+                        // ** ADD UI UPDATE CODE HERE **
+                    }
+                }); // callback
+
+            } catch (JSONException e) {
+                e.printStackTrace();
+            }
+        }
+    }); // callback
+} // external try
+catch (Exception ex) {
+    outputTextView.setText(ex.getMessage());
+}
 ```
+
+
 
 ## Task 3: Logout feature
 
