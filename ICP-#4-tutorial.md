@@ -44,6 +44,15 @@ You can tell from the **TranslateActivity** code that the **Yandex** API is bein
 
 For this feature, we want to get a list of supported features. That documentation is here: https://tech.yandex.com/translate/doc/dg/reference/getLangs-docpage/
 
+You can also test out this URL to see the results that come back for the getLangs command:
+https://translate.yandex.net/api/v1.5/tr.json/getLangs?key=trnsl.1.1.20151023T145251Z.bf1ca7097253ff7e.c0b0a88bea31ba51f72504cc0cc42cf891ed90d2&text=null&lang=en-es&[format=plain]&[options=1]&[callback=set]
+
+The output data looks like this:
+
+```
+{"dirs":["az-ru","be-bg","be-cs","be-de","be-en","be-es","be-fr", ...,"uk-tr"]}
+```
+
 ## Task 3: Logout feature
 
 ### User Interface
