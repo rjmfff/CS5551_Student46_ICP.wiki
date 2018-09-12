@@ -19,6 +19,24 @@ Source code is available [here](https://github.com/rjmfff/CS5551_Student46_ICP/t
 
 ## Screenshots
 
+![Login code](https://raw.githubusercontent.com/rjmfff/CS5551_Student46_ICP/master/images/icp4-code-login.png)
+
+![Translate code A](https://raw.githubusercontent.com/rjmfff/CS5551_Student46_ICP/master/images/icp4-code-translateA.png)
+
+![Translate code B](https://raw.githubusercontent.com/rjmfff/CS5551_Student46_ICP/master/images/icp4-code-translateB.png)
+
+![Translate code C](https://raw.githubusercontent.com/rjmfff/CS5551_Student46_ICP/master/images/icp4-code-translateC.png)
+
+![Login Activity](https://raw.githubusercontent.com/rjmfff/CS5551_Student46_ICP/master/images/icp4-loginscreen.png)
+
+![Translate Activity A](https://raw.githubusercontent.com/rjmfff/CS5551_Student46_ICP/master/images/icp4-translation.png)
+
+![Translate Activity B](https://raw.githubusercontent.com/rjmfff/CS5551_Student46_ICP/master/images/icp4-tobox.png)
+
+![Translate Activity C](https://raw.githubusercontent.com/rjmfff/CS5551_Student46_ICP/master/images/icp4-frombox.png)
+
+![Translate Activity D](https://raw.githubusercontent.com/rjmfff/CS5551_Student46_ICP/master/images/icp4-translation2.png)
+
 ## Video
 
 <a href="http://www.youtube.com/watch?feature=player_embedded&v=WYULfoyQVCk" target="_blank"><img src="http://img.youtube.com/vi/WYULfoyQVCk/0.jpg" alt="ICP3 Video" width="240" height="180" border="10" /></a>
