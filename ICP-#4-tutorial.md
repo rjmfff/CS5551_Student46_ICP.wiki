@@ -19,10 +19,48 @@ You will use the code provided to us in the tutorial, and modify the existing pr
 First, we need to find what gets called when the **Sign In** button gets clicked. Open the **content_login.xml** file, and click on the Sign In button. Its properties will be displayed on the right-hand side. In these properties, **onClick** shows us what function is called when this button is clicked.
 
 This button calls the ```checkCredentials``` function within the **LoginActivity.java** file. You can update the Username and Password here.
+-----
+
+## Task 2: Logout feature
+
+### User Interface
+
+Back in the **content_translate.xml** layout, add a **Button** to the page. Change its **text** property to "Log Out" and update its ID to something relating to its function. Adjust its styling as you'd like.
+
+You can move the button to the center of the form by changing its **layout_gravity** to **center_horizontal**. You can inspect the Convert button to copy its style properties.
+
+### Java Code
+
+We need to create a new function for the Logout button to call. In the **TranslateActivity.java**, create a new function:
+
+```java
+public void logout(View v) {
+    
+}
+```
+
+We have to pass ```View v``` for any function being called by a button.
+
+To go to the previous screen, we can reference the **LoginActivity.java** file to see how it brings us to the Translate screen:
+
+```java
+// The code to go FROM Login TO Translator
+Intent redirect = new Intent(LoginActivity.this, TranslateActivity.class);
+startActivity(redirect);
+```
+
+So all we have to change is going from TranslateActivity to LoginActivity.
+
+But don't forget - we have to update the UI again to link the button to this function!
+
+Go back to **content_translate.xml** and click on your Logout button. In the properties, change the 
+**onClick** property to our new function.
+
+![Properties pane](https://github.com/rjmfff/CS5551_Student46_ICP/blob/master/images/icp4e.png?raw=true)
 
 -----
 
-## Task 2: Add language options
+## Task 3: Add language options
 
 ### User Interface
 
@@ -354,16 +392,6 @@ String getURL = "https://translate.yandex.net/api/v1.5/tr.json/translate?key="
         "lang=" + fromCode + "-" + toCode + "&[format=plain]&[options=1]&[callback=set]";//The API service URL
 ```
 
-Phew. Okay. Take a break.
+Phew. Done.
 
------
-
-## Task 3: Logout feature
-
-### User Interface
-
-Back in the **content_translate.xml** layout, add a **Button** to the page. Change its **text** property to "Log Out" and update its ID to something relating to its function. Adjust its styling as you'd like.
-
-You can move the button to the center of the form by changing its **layout_gravity** to **center_horizontal**. You can inspect the Convert button to copy its style properties.
-
-### Java Code
+![Properties pane](https://github.com/rjmfff/CS5551_Student46_ICP/blob/master/images/icp4d.png?raw=true)
