@@ -40,18 +40,137 @@ In Android Studio, a dropdown box is called a **Spinner**. It is located under t
 
 ### Java Code
 
-You can tell from the **TranslateActivity** code that the **Yandex** API is being used for translations. Any API will usually have lots of documentation with it. You can view the Yandex translation API documentation here: https://tech.yandex.com/translate/doc/dg/concepts/About-docpage/
+**Documentation**:
 
-For this feature, we want to get a list of supported features. That documentation is here: https://tech.yandex.com/translate/doc/dg/reference/getLangs-docpage/
+* [Yandex API Documentation](https://tech.yandex.com/translate/doc/dg/concepts/About-docpage/)
+* [Yandex getLangs Documentation](https://tech.yandex.com/translate/doc/dg/reference/getLangs-docpage/)
+* [JSONObject Documentation](https://docs.oracle.com/middleware/maf240/mobile/api-ref/oracle/adfmf/json/JSONObject.html)
+
+**Instructions**:
+
+You can tell from the **TranslateActivity** code that the **Yandex** API is being used for translations. Any API will usually have lots of documentation with it.
+
+For this feature, we want to get a list of supported features.
 
 You can also test out this URL to see the results that come back for the getLangs command:
-https://translate.yandex.net/api/v1.5/tr.json/getLangs?key=trnsl.1.1.20151023T145251Z.bf1ca7097253ff7e.c0b0a88bea31ba51f72504cc0cc42cf891ed90d2&text=null&lang=en-es&[format=plain]&[options=1]&[callback=set]
+https://translate.yandex.net/api/v1.5/tr.json/getLangs?key=trnsl.1.1.20151023T145251Z.bf1ca7097253ff7e.c0b0a88bea31ba51f72504cc0cc42cf891ed90d2&ui=en
 
 The output data looks like this:
 
 ```
-{"dirs":["az-ru","be-bg","be-cs","be-de","be-en","be-es","be-fr", ...,"uk-tr"]}
+{"dirs":["az-ru","be-bg","be-cs","be-de","be-en","be-es","be-fr", ...,"uk-tr"], "langs": {"af" : "Afrikaans"}, ...}
 ```
+In JSON, the curly braces ```{ }``` signify an Object (or a map, key-value pairs), and the square brackets ```[ ]``` signify an array.
+
+Now, the default tutorial code may look intimidating:
+
+```java
+        try {
+            Request request = new Request.Builder()
+                    .url(getURL)
+                    .build();
+            client.newCall(request).enqueue(new Callback() {
+                @Override
+                public void onFailure(Call call, IOException e) {
+                    System.out.println(e.getMessage());
+                }
+                @Override
+                public void onResponse(Call call, Response response) throws IOException {
+                    final JSONObject jsonResult;
+                    final String result = response.body().string();
+                    try {
+                        jsonResult = new JSONObject(result);
+                        JSONArray convertedTextArray = jsonResult.getJSONArray("text");
+                        final String convertedText = convertedTextArray.get(0).toString();
+                        Log.d("okHttp", jsonResult.toString());
+                        runOnUiThread(new Runnable() {
+                            @Override
+                            public void run() {
+                                outputTextView.setText(convertedText);
+                            }
+                        });
+                    } catch (JSONException e) {
+                        e.printStackTrace();
+                    }
+                }
+            });
+        } catch (Exception ex) {
+            outputTextView.setText(ex.getMessage());
+        }
+```
+
+It might be a little less intimidating if you're familiar with JQuery - the anonymous functions (functions as parameters) look a bit odd, right? I'll try to explain what's going on.
+
+First, though, we need to add some items.
+
+#### Class member variables
+
+Within the ```TranslateActivity``` class, but outside of all the functions, there are member variables. Currently, there are a few variables to store references to the UI elements:
+
+```java
+String sourceText;
+TextView outputTextView;
+```
+
+These variables will be linked up to a UI element later, so that we can modify these items' values and properties from the Java code.
+
+We need some ```Spinner``` variables, if you created Spinners in the UI.
+
+```java
+Spinner fromSpinner;
+Spinner toSpinner;
+```
+
+#### Linking the variables to UI elements
+
+Next, the ```onCreate``` function is called automatically when this Activity is created. You will see some elements already being linked to their UI counterparts:
+
+```java
+outputTextView = (TextView) findViewById(R.id.txt_Result);
+```
+
+So you will do the same with your spinners:
+
+```java
+fromSpinner = (Spinner) findViewById(R.id.spin_from);
+toSpinner = (Spinner) findViewById(R.id.spin_to);
+```
+
+#### Creating a function to load supported languages
+
+In the tutorial, there's a ```translateText``` function to handle the button click when the user clicks "Convert". We will make a function to load in the language options, which will be called from ```onCreate```. Why? Because we want it to be loaded immediately once the Activity is loaded.
+
+You can create a simple function like this:
+
+```java
+public void populateSupportedLanguages() {
+}
+```
+
+And make sure you call it in the ```onCreate``` function:
+
+```java
+@Override
+protected void onCreate(Bundle savedInstanceState) {
+    super.onCreate(savedInstanceState);
+    setContentView(R.layout.activity_translate);
+
+    // Create variables to store references to the UI elements, so we can modify them in the Java code.
+    Toolbar toolbar = (Toolbar) findViewById(R.id.toolbar);
+    outputTextView = (TextView) findViewById(R.id.txt_Result);
+    fromSpinner = (Spinner) findViewById(R.id.spin_from);
+    toSpinner = (Spinner) findViewById(R.id.spin_to);
+    debugText = (TextView) findViewById(R.id.debugText);
+
+    setSupportActionBar(toolbar);
+
+    populateSupportedLanguages();
+}
+```
+
+#### Getting the language list
+
+
 
 ## Task 3: Logout feature
 
