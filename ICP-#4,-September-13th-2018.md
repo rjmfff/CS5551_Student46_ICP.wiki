@@ -8,6 +8,12 @@ For this ICP, I updated the tutorial project and added the following features:
 * Updated the translate feature to use the languages selected by the user from the Spinner objects
 * Added a logout button
 
+## Step-by-step
+
+In my tutorial write-up, you can view my step-by-step approach to implementing this.
+
+https://github.com/rjmfff/CS5551_Student46_ICP/wiki/ICP-%234-tutorial
+
 ## Code
 
 Source code is available [here](https://github.com/rjmfff/CS5551_Student46_ICP/tree/master/ICP4-2018-09-13/TranslateApp/TranslateApp)
