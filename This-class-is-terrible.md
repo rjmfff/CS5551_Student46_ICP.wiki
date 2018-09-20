@@ -154,8 +154,35 @@ If this were a simple webpage, this wouldn't be a problem.
 
 Of course, student emails shouldn't just be thrown up on a public website - but hey, there's Canvas for that.
 
-
 ### 3. Course Instruction encourages Poor Programming Practices
 
+As highlighted earlier, the assignments in this class feel more like random assignments pulled from the ether to give students work to do, rather than created to build a scaffolding for students to learn from and build off of.
+
+Additionally, each ICP topic is covered for around 3 weeks, changing so quickly as to potentially give students *whiplash*.
+
+![The current format of the class lessons](https://github.com/rjmfff/CS5551_Student46_ICP/blob/master/images/lessonslayout.png?raw=true)
+
+Due to the nature of changing topics so quickly, it hardly lends itself to students actually building a solid foundation in the technology. Beyond the lack of time, **resources** are not provided for students to properly learn the topics. Two or three bits of example code are given, but from there no learning resources are provided - books, online tutorials, etc. And one cannot learn a topic *well* just by copying-and-pasting code.
+
+Because of the lack of time given to a topic, the rigid due dates (again, ICPs are due on Fridays), and lack of resources provided, this encourages students to **learn wrong.** The system encourages us to build the bare minimum to get by, without understanding why we are doing what we are doing. And the industry does not need copy-paste wizards - it needs people who understand design, the structure, the underlying way the frameworks work, so that they can make the best decision for their problem domain.
+
+We are building fragmented knowledge without a foundation, leaving us with a misshapen, gnarled understanding of the MEAN stack.
+
 ### 4. Magic Numbers do not reflect Student Achievement
+
+Finally, assessment. On our ICPs, we get some numerical score, going up to 100. Meeting the assignment requirements (per the spec, not per what is verbally stated in Thursday's tutorials) will maybe net you a 96 or 97 point score, without further commentary on why you lost a few points.
+
+Asked in class, one TA said it was for additional styling. The document doesn't say to change the styling.
+
+So many graded assignments I've received throughout my college career has had magic numbers - numbers that are just numbers, that don't really describe how or why I got it. No grading breakdown, no schema, nothing.
+
+When I grade exams, I give the students this:
+
+![Math test grading schema](https://github.com/rjmfff/CS5551_Student46_ICP/blob/master/images/gradeschema.png?raw=true)
+
+When I grade projects, I give the students this:
+
+![Programming assignment grading schema](https://github.com/rjmfff/CS5551_Student46_ICP/blob/master/images/gradingschema2.png?raw=true)
+
+As students do their assignments, they understand how certain questions or features are weighted, and they understand the thresholds of how to get full credit, and what each bit of partial credit means.
 
