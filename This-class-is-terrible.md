@@ -102,8 +102,28 @@ As it is, I feel like the assignments in CS 5551 are a scatter-plot of topics th
 
 ![Two images. On the left, is a representation of assignments as different shapes of different sizes in different locations. "Disorganized assignments". On the right, brick-shaped assignments building upward to a pyramid. "Goal-oriented assignments"](https://github.com/rjmfff/CS5551_Student46_ICP/blob/master/images/assignments.png?raw=true)
 
-
 ### 2. Course Presentation causes Confusion and Frustration
+
+No LMS (learning management system) is perfect. Most aren't even very *good*. I am **not** a fan of Canvas. Many teachers opt to build external webpages to host their course content on, because it is so much easier to build some HTML than deal with the poor UX experience that is Canvas - or Blackboard, or D2L.
+
+Accessibility to course content and having a single, organized place for all the data was clearly the goal with the CS 5551 Google Spreadsheet document, shared with all the students. However...
+
+![The CS 5551 spreadsheet](https://github.com/rjmfff/CS5551_Student46_ICP/blob/master/images/cs5551-document.png?raw=true)
+
+... Good UX is not how I would describe it.
+
+#### The problem with the Google Doc.
+
+My first complaint about this Google Doc is that the calendar on the *Schedule* page does not list all the due dates for assignments. It lists Lab due dates and Project dates, but if I were to refer to it as a student - and I do - it does not tell me what I need to look out for.
+
+Additional information on what is due is scattered on the Tutorial-Lab tab and the Lecture-ProblemSets tab and the JournalClub tab. Thank goodness for my team, because I would have missed some of these otherwise.
+
+There is not a singular location I can go to, to find out what I need to be aware of for the week. This causes frustration, anxiety, and uncertainty in a student, who is always paranoid that they're *missing something important*. What if they miss an assignment? Even with my day planner I carry around, and my Google Calendar to store important dates, I am not flawless at planning - and obfuscation of important class dates only makes this more difficult.
+
+Something like a nice week-by-week breakdown view would have been appreciated:
+
+![Week-by-week breakdown of one of my courses](https://github.com/rjmfff/CS5551_Student46_ICP/blob/master/images/cs250-calendar.png?raw=true)
+
 
 ### 3. Course Instruction encourages Poor Programming Practices
 
