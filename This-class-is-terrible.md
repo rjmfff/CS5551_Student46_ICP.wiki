@@ -216,3 +216,23 @@ When I give projects, I give the students this:
 As students do their assignments, they understand how certain questions or features are weighted, and they understand the thresholds of how to get full credit, and what each bit of partial credit means.
 
 Beyond getting rid of some of the guesswork as to what their grade means, this also helps *me*, as an instructor, reduce inconsistencies between grades between students. I know what it means to get full credit, or three-quarters credit, or half-credit on a given question, and I am less likely to give some students a higher score than others for the same work.
+
+-----
+
+## What I hope to gain from writing this
+
+I'm not good at writing closings to things. 
+
+I mostly am venting - I am extremely frustrated with the pointless stress this class places on my shoulders; stress that does not have to be there. It's arbitrary. A course is a system, and the system does not have to be unfair.
+
+I do not think anyone involved in the class is purposely creating a course to be unfair to students, or purposely being lazy, or purposely being malicious. I don't think the creator of this course is sitting behind the scenes thinking, "This course must be hard for the sake of being hard! I will make the assignment deadlines short because life is suffering and suffering is life! Bwahahahaha!"
+
+I want the class to be better. I want every class to be great. I want instructors to build purposeful and meaningful courses that achieve a goal. And I know doing this is a lot of work; this is part of why I'm so busy this semester myself.
+
+I am not getting the things out of this class that I had hoped to. I want to learn the MEAN stack, but I am not learning the MEAN stack effectively. I do not have time to properly teach myself the MEAN stack. I want to learn about the items listed in the course catalog: project management, software metrics, code quality, testing, design, managing a team. But the resources presented in this class are only high-level and brief.
+
+Further, I am being burdened, beyond what I think is reasonable, by class policies. I want to live a life in balance, where I can meet the responsibilities of my own jobs, get my class work done, find time to volunteer to make the Kansas City metro a better place, spend time with my husband, taking care of my health, and yes - even play video games here and there. As it is, this course has inflated to be a daily burden on me, and one that I cannot get ahead of, since the access to assignments are only made the week-of.
+
+I want to grow and learn.
+
+I don't feel like I'm learning much here.
