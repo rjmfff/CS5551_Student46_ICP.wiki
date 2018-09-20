@@ -39,6 +39,12 @@ Finally, I find that it is also important to be organized. Disorganization cause
 
 I make sure to have a easy-to-follow [class website](http://edu.moosader.com/cs250-data-structures/weekbyweek.html) where they can find the class lectures, assignments, and other resources quickly and easily - all in one place. I find it easiest to maintain an external webpage, and have Canvas (the LMS) available for students to submit their assignments. Everything they need access to is on the external webpage, and everything they submit goes in one place.
 
+### Obligatory "Bloom's Taxonomy" diagram
+
+![Bloom's Taxonomy](https://github.com/rjmfff/CS5551_Student46_ICP/blob/master/images/bloom-taxonomy.jpg?raw=true)
+
+<sub>Diagram from <a href="https://cft.vanderbilt.edu/guides-sub-pages/blooms-taxonomy/">https://cft.vanderbilt.edu/guides-sub-pages/blooms-taxonomy/</a></sub>
+
 -----
 
 ## My complaints with CS 5551
