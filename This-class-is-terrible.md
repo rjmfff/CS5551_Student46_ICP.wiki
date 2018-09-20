@@ -112,7 +112,7 @@ Accessibility to course content and having a single, organized place for all the
 
 ... Good UX is not how I would describe it.
 
-#### The problem with the Google Doc.
+#### What's due?
 
 My first complaint about this Google Doc is that the calendar on the *Schedule* page does not list all the due dates for assignments. It lists Lab due dates and Project dates, but if I were to refer to it as a student - and I do - it does not tell me what I need to look out for.
 
@@ -123,6 +123,28 @@ There is not a singular location I can go to, to find out what I need to be awar
 Something like a nice week-by-week breakdown view would have been appreciated:
 
 ![Week-by-week breakdown of one of my courses](https://github.com/rjmfff/CS5551_Student46_ICP/blob/master/images/cs250-calendar.png?raw=true)
+
+#### My serial number is...
+
+I understand that, in a course of 60+ students, it can be hard to take attendance and keep track of projects. Especially when they're uploading assignments via Google Forms, rather than the dedicated Learning Management System.
+
+However, assigning each of us three numbers: Our personal student number (I'm 46), our team number (I'm 5), and our sub-team number (I'm 5-2, the second subgroup of team 5), is dehumanizing. I'm not Rachel. I'm 46. Learning my name does not matter. ```Beep beep boop boop boop.```
+
+The idea of counting up from 1 to 63 to take attendance is nice - it certainly does speed up the attendance process - though I would argue against even taking attendance in the first place. (The students are adults, they're responsible for taking advantage of the resources they need, including class. -- But that's just my personal teaching ethos.)
+
+For the rest of it, it feels like we're just a cog in the machine. We don't matter.
+
+#### Where does this go?
+
+An additional complexity added by having the separate Google Doc as well as Canvas is multiple places to upload assignments. Some assignments (Labs, Project docs) must be submitted both in Canvas as well as a Google Form. ICPs need only be submitted via the Google Form, but not Canvas.
+
+Why the disconnect? And what happens if I turn it in on one place, but forget to in another place? Why require the students to duplicate this work?
+
+As somebody who has used Canvas as a teacher, I **know** its grading system is not great. But it workable. And it has a system in place for allowing access to certain assignments to certain people (teachers, TAs, etc.), and a centralized system for grades to be posted and assignment progress to be tracked. 
+
+There is no reason to duplicate the work (and the mental work required to *remember* to do this) in this manner. Host the course content on the external page, have students submit their work on the LMS.
+
+![A screenshot of the Google Form to submit an assignment in](https://github.com/rjmfff/CS5551_Student46_ICP/blob/master/images/tutorail.png?raw=true)
 
 
 ### 3. Course Instruction encourages Poor Programming Practices
