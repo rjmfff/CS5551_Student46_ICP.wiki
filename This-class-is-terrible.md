@@ -146,6 +146,14 @@ There is no reason to duplicate the work (and the mental work required to *remem
 
 ![A screenshot of the Google Form to submit an assignment in](https://github.com/rjmfff/CS5551_Student46_ICP/blob/master/images/tutorail.png?raw=true)
 
+#### Read only
+
+This Google Doc is also read-only - which I understand. The problem I have with this is that Google Docs **does not allow copy-pasting** out of the document. If I want to email a TA or a classmate, or even copy the schedule off the schedule page (which I tried to do, but could not, so I [typed it all out in frustration](https://github.com/rjmfff/Rachels-CS-5551-repo/blob/master/README.md)).
+
+If this were a simple webpage, this wouldn't be a problem.
+
+Of course, student emails shouldn't just be thrown up on a public website - but hey, there's Canvas for that.
+
 
 ### 3. Course Instruction encourages Poor Programming Practices
 
