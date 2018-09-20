@@ -28,13 +28,18 @@ I like to build my courses with a regular rhythm that does not change throughout
 
 Each item has its own purpose, and has its own difficulty level.
 
-* **Lectures**: Introduce a topic and explain all the foundational detals.
-* **In-class Labs**: Provide simple programming assignments with straightforward instructions (sometimes step-by-step, depending on course level) so that students get hands-on knowledge with the topic, cementing what was covered in the lecture.
+* **Lectures**: Introduce a topic and pexplain all the foundational detals](http://edu.moosader.com/cs250-data-structures/course-content/presentations/Linked%20Lists.pdf).
+* **In-class Labs**: Provide simple programming assignments with [straightforward instructions](http://edu.moosader.com/cs250-data-structures/course-content/labs/lab3-testing.html) (sometimes step-by-step, depending on course level) so that students get hands-on knowledge with the topic, cementing what was covered in the lecture.
 * **Homework Assignments**: These take-home assignments require more time for problem solving and design, but also include a specification of exactly what is expected. Additionally, for foundational classes like C++ Programming and Data Structures, I often also include unit tests for students to self-assess.
 * **Exams**: These exams are based on theory (foundational knowledge of how things work), terminology (being able to communicate that knowledge), and some coding (ability to turn the understanding of the theory into code.) I always let students know my expectations on the exams ahead of time, so that they do not feel like all the topics are chosen at random.
 
+I also like to provide my students with multiple resources for learning what they need to know. The courses often include a textbook, but also my detailed [teaching slides](http://edu.moosader.com/cs250-data-structures/viewbyassignment.html) (sometimes [video lectures](http://edu.moosader.com/cs200.html), recorded and edited to be concise and accessible), and links to external webpage resources.
 
+Finally, I find that it is also important to be organized. Disorganization causes students to miss assignments or information that they need, leads to frustration with the course, and also causes students to disengage. If you feel like how well you do in a course is somewhat *random*, it is easy to lose personal investment with the class.
 
+I make sure to have a easy-to-follow [class website](http://edu.moosader.com/cs250-data-structures/weekbyweek.html) where they can find the class lectures, assignments, and other resources quickly and easily - all in one place. I find it easiest to maintain an external webpage, and have Canvas (the LMS) available for students to submit their assignments. Everything they need access to is on the external webpage, and everything they submit goes in one place.
+
+## My complaints with CS 551
 
 
 ## ICPs
@@ -93,4 +98,4 @@ This assignment covers Android development, including using APIs for location an
 
 ## Scoring and magic numbers
 
-## 
+## Site organization
