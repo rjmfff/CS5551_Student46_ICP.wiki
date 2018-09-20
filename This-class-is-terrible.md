@@ -162,11 +162,23 @@ Additionally, each ICP topic is covered for around 3 weeks, changing so quickly 
 
 ![The current format of the class lessons](https://github.com/rjmfff/CS5551_Student46_ICP/blob/master/images/lessonslayout.png?raw=true)
 
+#### Do the bare minimum
+
 Due to the nature of changing topics so quickly, it hardly lends itself to students actually building a solid foundation in the technology. Beyond the lack of time, **resources** are not provided for students to properly learn the topics. Two or three bits of example code are given, but from there no learning resources are provided - books, online tutorials, etc. And one cannot learn a topic *well* just by copying-and-pasting code.
 
 Because of the lack of time given to a topic, the rigid due dates (again, ICPs are due on Fridays), and lack of resources provided, this encourages students to **learn wrong.** The system encourages us to build the bare minimum to get by, without understanding why we are doing what we are doing. And the industry does not need copy-paste wizards - it needs people who understand design, the structure, the underlying way the frameworks work, so that they can make the best decision for their problem domain.
 
 We are building fragmented knowledge without a foundation, leaving us with a misshapen, gnarled understanding of the MEAN stack.
+
+#### I don't need that
+
+Some of these labs and in class projects feel like work for the sake of work. It is good to learn about how APIs work and how to implement them, but when an assignment covers using VR with the Android platform, it feels like something I need to **waste my time on**, rather than focusing on building our semester project - and all the design, research, coding, and reading of documentation that goes into that.
+
+Every assignment is a new API that we use for one assignment only. That means getting new API keys, reading new documentation, building a new application, debugging new code. Why is there so much duplication of work? Is this a class on learning every current API available, or a class on *software engineering*?
+
+I would prefer to have Thursdays as free-work-days in class, where we can work on our projects and ask questions to the TAs as they come up. This would give us time to work on our projects and learn the tools we need, but also have access to help if we have questions.
+
+
 
 ### 4. Magic Numbers do not reflect Student Achievement
 
