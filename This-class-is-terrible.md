@@ -162,6 +162,17 @@ Additionally, each ICP topic is covered for around 3 weeks, changing so quickly 
 
 ![The current format of the class lessons](https://github.com/rjmfff/CS5551_Student46_ICP/blob/master/images/lessonslayout.png?raw=true)
 
+#### Teaching myself
+
+While being able to teach oneself is a desirable skill to have, the purpose of taking a class is to learn. The class does not need to be completely hand-holding of the students, but there is a severe lack of instruction when it comes to the technical aspects of this course, especially considering the *requirements* of the semester project.
+
+I have a background in web and mobile development, though none with the MEAN stack. Not all students in this class will have the same background, and are possibly starting from scratch with regards to web development or mobile development, and the course content does not do a suitable job teaching them the new topics and guiding them to complete assignments.
+
+I often find myself teaching my classmates after I take the time to teach myself. Even then, for new topics, I only teach myself the bare minimum of what I need to finish the assignment, rather than giving myself the time to build a solid foundation on the new topics. This is due to the time constraints.
+
+What do we need to solve this? Either we need tutorials that lay things out more clearly - *Foundation, foundation, foundation* - or we need adequate time and resources to teach ourselves. Adequate resources means books, lessons, something beyond just a bit of sample code.
+
+
 #### Do the bare minimum
 
 Due to the nature of changing topics so quickly, it hardly lends itself to students actually building a solid foundation in the technology. Beyond the lack of time, **resources** are not provided for students to properly learn the topics. Two or three bits of example code are given, but from there no learning resources are provided - books, online tutorials, etc. And one cannot learn a topic *well* just by copying-and-pasting code.
