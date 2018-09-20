@@ -181,7 +181,9 @@ What do we need to solve this? Either we need tutorials that lay things out more
 
 #### Do the bare minimum
 
-Due to the nature of changing topics so quickly, it hardly lends itself to students actually building a solid foundation in the technology. Beyond the lack of time, **resources** are not provided for students to properly learn the topics. Two or three bits of example code are given, but from there no learning resources are provided - books, online tutorials, etc. And one cannot learn a topic *well* just by copying-and-pasting code.
+Due to the nature of changing topics so quickly, it hardly lends itself to students actually building a solid foundation in the technology. Beyond the lack of time, **resources** are not provided for students to properly learn the topics. Two or three bits of example code are given, but from there no learning resources are provided - books, online tutorials, etc. 
+
+One cannot learn a topic *well* just by doing Google searches, finding Stack Overflow solutions, and copying-and-pasting code to complete assignments. And that is *exactly* what we are doing.
 
 Because of the lack of time given to a topic, the rigid due dates (again, ICPs are due on Fridays), and lack of resources provided, this encourages students to **learn wrong.** The system encourages us to build the bare minimum to get by, without understanding why we are doing what we are doing. And the industry does not need copy-paste wizards - it needs people who understand design, the structure, the underlying way the frameworks work, so that they can make the best decision for their problem domain.
 
