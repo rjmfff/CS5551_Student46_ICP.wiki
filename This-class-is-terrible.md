@@ -176,13 +176,14 @@ Asked in class, one TA said it was for additional styling. The document doesn't 
 
 So many graded assignments I've received throughout my college career has had magic numbers - numbers that are just numbers, that don't really describe how or why I got it. No grading breakdown, no schema, nothing.
 
-When I grade exams, I give the students this:
+When I give exams, I give the students this:
 
 ![Math test grading schema](https://github.com/rjmfff/CS5551_Student46_ICP/blob/master/images/gradeschema.png?raw=true)
 
-When I grade projects, I give the students this:
+When I give projects, I give the students this:
 
 ![Programming assignment grading schema](https://github.com/rjmfff/CS5551_Student46_ICP/blob/master/images/gradingschema2.png?raw=true)
 
 As students do their assignments, they understand how certain questions or features are weighted, and they understand the thresholds of how to get full credit, and what each bit of partial credit means.
 
+Beyond getting rid of some of the guesswork as to what their grade means, this also helps *me*, as an instructor, reduce inconsistencies between grades between students. I know what it means to get full credit, or three-quarters credit, or half-credit on a given question, and I am less likely to give some students a higher score than others for the same work.
