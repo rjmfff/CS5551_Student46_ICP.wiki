@@ -1,3 +1,19 @@
+## What is the purpose of a college class?
+
+In college, adults are taking classes to gain a foundation in a specific area, such as Computer Science. Undergrad classes especially are meant to introduce students to brand-new topics and guide them throughout the learning process. Grad level classes may be designed with the expectation that the student already knows *how to learn* and has knowledge of the *fundamental principles of computer science*, but the purpose is also to further build upon the students' foundational knowledge to build deeper understanding in a given field.
+
+Gradschool is expected to be more challenging and rigorous, definitely. However, I myself believe that a course and its content can be *challenging* and *rigorous* without adding undue burden on the student via class policies.
+
+## My Teaching Ethos
+
+I believe that classes, no matter the level, exist to instruct the student. I have seen many instructors act as if the point of a college class is for the student to *prove what they already know*, but I disagree with this. The student enrolls at a college, and pays for classes, to gain instruction. Otherwise, why would a student not stay at home and study at their own leisure?
+
+The teacher's purpose is to provide resources, guidance, and learning experiences. Teaching does not necessarily mean handing out all the correct answers to a problem, but instead to build a framework for a student to begin teaching themselves and mastering the topics on their own. It is akin to the instructor building a playground, and the students being free to play and explore on that playground, but the ground is specifically architectured to help the student climb to heights they may not be able to achieve independently.
+
+
+
+
+
 ## ICPs
 
 For ICPs in general, we are given code and asked to modify it.
