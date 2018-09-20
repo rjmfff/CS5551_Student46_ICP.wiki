@@ -28,7 +28,7 @@ I like to build my courses with a regular rhythm that does not change throughout
 
 Each item has its own purpose, and has its own difficulty level.
 
-* **Lectures**: Introduce a topic and pexplain all the foundational detals](http://edu.moosader.com/cs250-data-structures/course-content/presentations/Linked%20Lists.pdf).
+* **Lectures**: Introduce a topic and explain all the [foundational detals](http://edu.moosader.com/cs250-data-structures/course-content/presentations/Linked%20Lists.pdf).
 * **In-class Labs**: Provide simple programming assignments with [straightforward instructions](http://edu.moosader.com/cs250-data-structures/course-content/labs/lab3-testing.html) (sometimes step-by-step, depending on course level) so that students get hands-on knowledge with the topic, cementing what was covered in the lecture.
 * **Homework Assignments**: These take-home assignments require more time for problem solving and design, but also include a specification of exactly what is expected. Additionally, for foundational classes like C++ Programming and Data Structures, I often also include unit tests for students to self-assess.
 * **Exams**: These exams are based on theory (foundational knowledge of how things work), terminology (being able to communicate that knowledge), and some coding (ability to turn the understanding of the theory into code.) I always let students know my expectations on the exams ahead of time, so that they do not feel like all the topics are chosen at random.
@@ -39,7 +39,38 @@ Finally, I find that it is also important to be organized. Disorganization cause
 
 I make sure to have a easy-to-follow [class website](http://edu.moosader.com/cs250-data-structures/weekbyweek.html) where they can find the class lectures, assignments, and other resources quickly and easily - all in one place. I find it easiest to maintain an external webpage, and have Canvas (the LMS) available for students to submit their assignments. Everything they need access to is on the external webpage, and everything they submit goes in one place.
 
-## My complaints with CS 551
+## My complaints with CS 5551
+
+My immediate reaction to this course is, *"This is the antithesis of everything I consider to be a good course"*. That may seem a bit dramatic, and it is definitely coming from a place of frustration. I am also quite picky with course design, just as I am with software design. After having experience building software from the ground up and working with great UX designers, any time I encounter a poorly designed user experience, it is like nails on a chalkboard.
+
+I understand that, "this is not how *I* would do it" is not a good enough argument for anything. This is why I'm funneling this frustration into writing about why I dislike this class, why I think it is not achieving the goal of instructing students in Software Engineering topics, and why it is actually teaching poor programming practices.
+
+### The Course Catalog
+
+The [UMKC Course Catalog entry for CS 5551](https://catalog.umkc.edu/colleges-schools/computing-engineering-school-of/#courseinventory) is as follows:
+
+> Current concepts in software architecture and design, comparative analysis for design, object-oriented software design, software quality criteria for evaluation of software design. Introduction to metrics, project management and managerial ethics.
+
+From this, the goals for this class are:
+
+* Teach about software architecture
+* Teach about the design of software systems
+* Teach about analyzing designs
+* Teach about object-oriented design
+* Teach about software quality and evaluating that quality
+* Teach about software metrics
+* Teach about project management
+* Teach about ethical management of a software team
+
+I feel that there are several core aspects that weaken the effectiveness of this class, which I will be going into. First, course policies present an undue burden on the students and not respecting students as human individuals with other responsibilities. Second, the presentation of course contents causes confusion, as the course information is fragmented across multiple areas and do not provide students with a clear picture of the course, the schedule, and what is expected. Third, the instruction of the topics in this class do not guide the students in building a strong foundation in the topics new to them. No resources are provided for them to self-learn appropriately, and what fragments of resources *are* provided only encourage students to build kludged-together pieces of code that are neither not maintainable nor good programming practice. Finally, assessment of students is unclear and murky, leaving students with a sense that they're being given "magic numbers" in the form of points, without any rhyme or reason as to how these numbers correlate with their work.
+
+-----
+
+WIP
+
+
+This is a 3 credit hour class, meeting twice a week for an hour and fifteen minutes each session. This implies a certain amount of rigor in the class, which I feel is overshot by the way the class is actually structured.
+
 
 
 ## ICPs
