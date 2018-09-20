@@ -72,7 +72,35 @@ UMKC is a special campus. It is in the heart of Kansas City, Missouri, and adver
 
 It is important for instructors at UMKC to acknowledge and respect this aspect of their students' lives. I would personally argue that even a full-time student without much responsibility also deserves to have instructors respect their time and not take it for granted.
 
-A class can be challenging and rigorous, while still making the course policies equitable to the students. A class that accommodates students isn't *babying* students, or making the course *less rigorous*.
+A class can be challenging and rigorous, while still making the course policies equitable to the students. A class that accommodates students isn't *babying* students, or making the course *less rigorous*. The act of being in college, in and of itself, should not be the challenging part - it is the content, the area of expertise we have jumped into. The work we must put forth, with the *guidance* of the instructor, to build the scaffolding of our understanding.
+
+With that all said, in CS 5551 I believe an undue burden is put upon students with the restrictive assignment schedule. This is a 3 credit hour class, meeting twice a week for an hour and fifteen minutes each session. This implies a certain amount of rigor in the class, which I feel is overshot by the way the class is actually structured. 
+
+#### ICPs (In Class Projects)
+
+Weekly ICPs are made available on Mondays and due by Fridays, though they are expected to be done "in class" on Thursdays, along with a tutorial presented by the TAs.
+
+The scope of the ICPs vary. Usually, the student is expected to implement only a few features, but the complexity of these features is what causes issues. Often, if a student does not have prior experience with the platform or the APIs being taught, the time it takes to implement the program will be more than the allotted class time (one hour and fifteen minutes, minus about thirty minutes of tutorial.)
+
+Students who have no prior experience with the topic at hand will need the tutorial and TA help to even begin the assignment, and by that time they have such a short amount of time to complete it.
+
+Additionally, many students who come to UMKC are working adults. Many of us work during the week (Monday through Friday), and do not have a full Friday available to dedicate to finishing up these weekly assignments.
+
+Disallowing the use of the weekend - or even just Saturday - causes students to have to sacrifice time to sleep, cook and eat healthy, exercise, spend time with families, or even deal with their work responsibilities in a timely manner because of this constraint. The lack of balance in life creates frustration and anger, decreases health and happiness, and makes the student overall less effective. Lack of sleep has consequences on ones' cognitive abilities, not to mention their inter-personal communication skills (i.e., being irritable doesn't help the team dynamic.)
+
+The scheduling of weekly ICPs causes a burden on students that *does not need to be there.* With only a small change to the structure of the course, students would be allowed to get their work done in a more reasonable time.
+
+#### Overloading of work
+
+In the class, there are multiple assignment types, each with their own length of time to work on and due dates. This includes the In Class Projects, but also Labs, Journal reading, presentations, and responses, the semester Project, Exams, and even a non-optional Hackathon.
+
+In my experience so far in this class, the workload is so great that my team and I have barely had time to work on the coding of our own project - we end up getting bogged down in teaching ourselves what we need to know in order to complete the ICPs and Labs. Additionally, these ICPs' and Labs' topics appear to be only tangentially related to the semester project we are to be working on, and divert attention away from time we could be using to learn about the APIs we need and platforms we must learn. Because of this, it feels like these assignments mostly exist for the sake of making students work on *something*, rather than having a specific purpose in the grand scheme of the class.
+
+Back in 2013, I taught CS 490 WD (Special Topics: Web Development) at UMKC. Per the course catalog, this class was to include teaching over HTML, CSS, MySQL, PHP, and JS. That is a lot for one semester. I achieved this by segmenting the course into parts - HTML first, then CSS, then PHP, then MySQL, and so on. This is similar to our CS 5551 class. Also similarly, I had students work in groups to build up a website throughout the semester. However, I also made sure students understood that the first iteration would be based around creating pages, second iteration over styling, third over back-end development, and fourth over database (with JavaScript being optional at the time). The labs in class during this time were structured so as to help the students build a *foundation* in each topic, learning a bit at a time, but building a strong understanding of the material. The homework itself was geared around helping the students build up their own semester projects over time, rather than diverting attention away from it.
+
+As it is, I feel like the assignments in CS 5551 are a scatter-plot of topics that may or may not come in handy (e.g., we are definitely not going to use VR in our project, but it is covered in this week's tutorial), rather than a set of assignments building us up one step at a time, with a particular focus (to learn the MEAN stack).
+
+
 
 
 ### 2. Course Presentation causes Confusion and Frustration
