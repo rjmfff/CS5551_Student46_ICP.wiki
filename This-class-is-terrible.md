@@ -1,3 +1,34 @@
+## ICPs
+
+For ICPs in general, we are given code and asked to modify it.
+
+* Without the ability to build something from the ground up, a lot of the aspects of development are obscured.
+* There is no supplemental information provided for us to learn the topic from the ground-up.
+* The example source code is just snippets of features here and there and is not adequate to form a proper foundation of the topics.
+* Learning to read documentation for APIs is a useful skill for a software developer to have, however more background on how APIs work would have been useful.
+* Background or review information on web development, including HTML and CSS, using tools like the JS console, etc. should have been provided. It can be difficult for a student, inexperienced with a topic, to locate quality instructional material on their own, and it is up to the instructors to offer guidance here.
+* Often, requirements that are expected by the TAs are not explicitly documented in the assignment documentation but mentioned during the Thursday class. For those of us who have to do the assignment early, this is frustrating.
+
+### ICP3
+
+* Needing two controllers for this one wasn't mentioned until the Thursday class.
+* Additionally, background information on *how* to utilize two controllers was not highlighted, and the TA available would not answer how to do it, because that was part of the "challenge of the assignment."
+* My response was that this is a "Software Engineering" class, not an Angular class. We have not been given proper Angular instruction or foundational knowledge up until this point, so it is unreasonable to expect to be able to figure this out in the two days allowed for this assignment. (Again, the ICPs are made available early, but this "two controller" requirement was not specified until the class period.)
+
+### ICP4 and ICP5
+
+For these ICPs, we were working with Android Studio to modify projects that use various APIs.
+
+* My understanding is that we are expected to use Ionic to convert a HTML/CSS/JS website into a mobile app. As such, it seems odd to be giving instructions on how to build an app using Android Studio rather than the frameworks we are expected to use.
+* Again, not enough background is given to really help us build our knowledge. Most of it is fumbling around with the UI and code until we figure things out.
+
+### ICP5
+
+This assignment covers Android development, including using APIs for location and camera, as well as Google cardboard and virtual reality?
+
+* Not all student groups are going to be working on projects that require all the APIs covered in this course. Therefore, spending time on Virtual Reality seems like a complete waste of time, when time is already at a premium.
+* I would rather be given the time to research the APIs we will *actually* be using for our project, and be able to begin properly implementing them for our work.
+
 ## Class policies
 
 * Class policies are not accommodating towards students who work full time jobs. UMKC, as a campus in a city, has many non-traditional students (students who go to school full time and have part-time or no work, generally expected to not have many responsibilities outside of school).
@@ -23,15 +54,3 @@
 
 ## Assignment complaints
 
-## ICPs
-
-For ICPs in general, we are given code and asked to modify it.
-
-* Without the ability to build something from the ground up, a lot of the aspects of development are obscured.
-
-### ICP5
-
-This assignment covers Android development, including using APIs for location and camera, as well as Google cardboard and virtual reality?
-
-* Not all student groups are going to be working on projects that require all the APIs covered in this course. Therefore, spending time on Virtual Reality seems like a complete waste of time, when time is already at a premium.
-* I would rather be given the time to research the APIs we will *actually* be using for our project, and be able to begin properly implementing them for our work.
