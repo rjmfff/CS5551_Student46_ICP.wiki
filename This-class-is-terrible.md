@@ -20,3 +20,18 @@
   * I often find myself teaching my classmates after I take the time to teach myself. Even then, for new topics, I only teach myself the bare minimum of what I need to finish the assignment, rather than giving myself the time to build a solid foundation on the new topics. This is due to the time constraints.
   * Additionally, this means I have to work on assignments *earlier* than everybody else, so that I have time to complete my assignments as well as also ensure my classmates have time to complete theirs, with my guidance.
   * I have a background in web and mobile development, though none with the MEAN stack. Not all students in this class will have the same background, and are possibly starting from scratch with regards to web development or mobile development, and the course content does not do a suitable job teaching them the new topics and guiding them to complete assignments.
+
+## Assignment complaints
+
+## ICPs
+
+For ICPs in general, we are given code and asked to modify it.
+
+* Without the ability to build something from the ground up, a lot of the aspects of development are obscured.
+
+### ICP5
+
+This assignment covers Android development, including using APIs for location and camera, as well as Google cardboard and virtual reality?
+
+* Not all student groups are going to be working on projects that require all the APIs covered in this course. Therefore, spending time on Virtual Reality seems like a complete waste of time, when time is already at a premium.
+* I would rather be given the time to research the APIs we will *actually* be using for our project, and be able to begin properly implementing them for our work.
