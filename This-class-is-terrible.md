@@ -6,9 +6,32 @@ Gradschool is expected to be more challenging and rigorous, definitely. However,
 
 ## My Teaching Ethos
 
+### What are classes for?
+
 I believe that classes, no matter the level, exist to instruct the student. I have seen many instructors act as if the point of a college class is for the student to *prove what they already know*, but I disagree with this. The student enrolls at a college, and pays for classes, to gain instruction. Otherwise, why would a student not stay at home and study at their own leisure?
 
+### What is my role as a teacher?
+
 The teacher's purpose is to provide resources, guidance, and learning experiences. Teaching does not necessarily mean handing out all the correct answers to a problem, but instead to build a framework for a student to begin teaching themselves and mastering the topics on their own. It is akin to the instructor building a playground, and the students being free to play and explore on that playground, but the ground is specifically architectured to help the student climb to heights they may not be able to achieve independently.
+
+### How do I build my courses?
+
+When I am designing a course, I understand that many of my students work. Especially at the community college level, but also in particular for UMKC (being a campus in a city), I understand that many students are "non-traditional", who may work office jobs, or full-time otherwise. Even if a student is a full-time student working part-time, or even a part-time student with no other urgent responsibilities, I respect the student's right to a balance between their personal life, school, work, and any other commitments they find important. I do not go into designing a course with the idea that my students should be *overworked for the sake of overwork*. Actually, I try my best to build my framework in a way that is helpful for the student to go at their own pace (within some basic schedule required by the course), that gives them freedom to also focus on other classes and responsibilities. I understand that my class is not the only class they are taking (and even if it is, the purpose of my class is not to be an all-engrossing burden on one's life.)
+
+I like to build my courses with a regular rhythm that does not change throughout the semester, so that students can always predict how their week will go. I do not like surprising my students. A week in a course usually goes like this:
+
+* Class day 1, I lecture on Topic A for 15 minutes. Then, the students do work in class (in class labs) for the remaining class period.
+* Class day 2, I lecture on Topic B for 15 minutes. Then, the students do work in class (in class labs) for the remaining class period.
+* In class labs are due on Fridays the week the topics are introduced.
+* Online quizzes for the course, based on textbook reading or lecture slides, are due the Monday following the week introduced.
+* Homework assignments are due the Friday the *week after* the topics are introduced.
+
+Each item has its own purpose, and has its own difficulty level.
+
+* **Lectures**: Introduce a topic and explain all the foundational detals.
+* **In-class Labs**: Provide simple programming assignments with straightforward instructions (sometimes step-by-step, depending on course level) so that students get hands-on knowledge with the topic, cementing what was covered in the lecture.
+* **Homework Assignments**: These take-home assignments require more time for problem solving and design, but also include a specification of exactly what is expected. Additionally, for foundational classes like C++ Programming and Data Structures, I often also include unit tests for students to self-assess.
+* **Exams**: These exams are based on theory (foundational knowledge of how things work), terminology (being able to communicate that knowledge), and some coding (ability to turn the understanding of the theory into code.) I always let students know my expectations on the exams ahead of time, so that they do not feel like all the topics are chosen at random.
 
 
 
@@ -68,5 +91,6 @@ This assignment covers Android development, including using APIs for location an
   * Additionally, this means I have to work on assignments *earlier* than everybody else, so that I have time to complete my assignments as well as also ensure my classmates have time to complete theirs, with my guidance.
   * I have a background in web and mobile development, though none with the MEAN stack. Not all students in this class will have the same background, and are possibly starting from scratch with regards to web development or mobile development, and the course content does not do a suitable job teaching them the new topics and guiding them to complete assignments.
 
-## Assignment complaints
+## Scoring and magic numbers
 
+## 
