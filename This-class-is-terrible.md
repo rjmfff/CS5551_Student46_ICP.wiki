@@ -100,7 +100,7 @@ Back in 2013, I taught CS 490 WD (Special Topics: Web Development) at UMKC. Per 
 
 As it is, I feel like the assignments in CS 5551 are a scatter-plot of topics that may or may not come in handy (e.g., we are definitely not going to use VR in our project, but it is covered in this week's tutorial), rather than a set of assignments building us up one step at a time, with a particular focus (to learn the MEAN stack).
 
-
+![Two images. On the left, is a representation of assignments as different shapes of different sizes in different locations. "Disorganized assignments". On the right, brick-shaped assignments building upward to a pyramid. "Goal-oriented assignments"](https://github.com/rjmfff/CS5551_Student46_ICP/blob/master/images/assignments.png?raw=true)
 
 
 ### 2. Course Presentation causes Confusion and Frustration
