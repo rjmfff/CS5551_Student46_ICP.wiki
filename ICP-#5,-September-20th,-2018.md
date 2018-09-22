@@ -22,6 +22,12 @@ There are two separate pieces for this assignment: Getting the current location 
 
 * [Location and context overview](https://developer.android.com/training/location/)
 
+### Gradle updates
+
+May need to update gradle for the following problems:
+
+* [Cannot Resolve Symbol: FusedLocationProviderClient](implementation "com.google.android.gms:play-services-location:15.0.1")
+
 -----
 
 # Step-by-step Guide
