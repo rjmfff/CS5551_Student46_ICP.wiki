@@ -197,9 +197,13 @@ Every assignment is a new API that we use for one assignment only. That means ge
 
 I would prefer to have Thursdays as free-work-days in class, where we can work on our projects and ask questions to the TAs as they come up. This would give us time to work on our projects and learn the tools we need, but also have access to help if we have questions.
 
+### 4. Topics covered in the course is out of scope of the topic
 
+The point that class topics are not covered well is almost moot entirely because when it comes down to it, the topics covered in this course are **outside of the scope of the topic of Software Engineering**. Software Engineering is about the process of building software from the ground-up: working with a team and possibly a client on design, management, development, and testing. In general, this sort of course should be *language-agnostic*. 
 
-### 4. Magic Numbers do not reflect Student Achievement
+This course feels more like a rushed programming course, poorly planned, implemented, and taught, than a course on software engineering. This also builds frustration at the amount of time students must invest in topics that are not actually related to what we had hoped to learn from this course.
+
+### 5. Magic Numbers do not reflect Student Achievement
 
 Finally, assessment. On our ICPs, we get some numerical score, going up to 100. Meeting the assignment requirements (per the spec, not per what is verbally stated in Thursday's tutorials) will maybe net you a 96 or 97 point score, without further commentary on why you lost a few points.
 
